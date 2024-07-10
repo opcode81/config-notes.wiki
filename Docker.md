@@ -8,6 +8,9 @@
     snap install docker
     apt-get install docker.io
 
+To also install docker-compose:
+
+    apt install docker-compose-v2
 
 Start docker service:
 
