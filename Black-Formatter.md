@@ -158,6 +158,7 @@ def _create_worst_rejected_best_accepted_plot(self, episode_collection: EpisodeC
 
 Unreadable signature:
 
+```python
 def create_variations_sequentially(
         self,
         variation_scope: VariationInstructionSnippet
@@ -165,9 +166,11 @@ def create_variations_sequentially(
         variation_description_sequence: VariationDescriptionSequence
         | Sequence[str] = VariationDescriptionSequence.UI_ELEMENT_STATES,
     ) -> SVGVariations:
+```
 
 better:
 
+```python
 def create_variations_sequentially(
         self,
         variation_scope: VariationInstructionSnippet
@@ -175,3 +178,4 @@ def create_variations_sequentially(
         variation_description_sequence: VariationDescriptionSequence
             | Sequence[str] = VariationDescriptionSequence.UI_ELEMENT_STATES,
     ) -> SVGVariations:
+```
