@@ -6,6 +6,10 @@ Here's a concise summary of group management:
 - Command: `groupadd <groupname>`
 - Example: `groupadd developers`
 
+## Renaming a Group
+
+   groupmod -n new_name old_name
+
 ## Deleting Groups
 - Command: `groupdel <groupname>` 
 - Example: `groupdel developers`
