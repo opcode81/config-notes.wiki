@@ -8,7 +8,7 @@ Here's a concise summary of group management:
 
 ## Renaming a Group
 
-   groupmod -n new_name old_name
+    groupmod -n new_name old_name
 
 ## Deleting Groups
 - Command: `groupdel <groupname>` 
