@@ -1,0 +1,1 @@
+General notes about Linux.
