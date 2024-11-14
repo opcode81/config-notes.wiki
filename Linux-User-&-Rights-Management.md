@@ -1,4 +1,8 @@
-Here's a concise summary of group management:
+# User Management
+
+Adding a user without a password (e.g. for technical users):
+
+    sudo useradd -p '!' username
 
 # Group Management
 
