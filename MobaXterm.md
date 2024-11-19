@@ -20,8 +20,8 @@ alias gti=git
 
 source /C/ProgramData/Miniconda3/etc/profile.d/conda.sh
 
-# make sure rsync uses 
-export RSYNC_RSH="C:\Progra~1\PuTTY\plink.exe"
+# make sure rsync uses Putty's plink (should be in PATH)
+export RSYNC_RSH="plink.exe"
 
 # add old MobaXterm binaries to path
 export PATH=$PATH:~/bin/MobaXterm/slash/bin
@@ -34,3 +34,9 @@ Add inclusion of `.bashrc`
 ```
 if [ -f ~/.bashrc ]; then . ~/.bashrc; fi
 ```
+
+# Configuring the Git-Bash Shell
+
+Add session:
+ * Terminal shell: Bash (external)
+ * Pick Git-Bash
