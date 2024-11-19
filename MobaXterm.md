@@ -3,6 +3,23 @@
 
 [Download binaries](http://www.power-xs.net/opcode/temp/listing/software/MobaXterm-slash-bin.7z) (from MobaXterm/slash/bin folder of an old version) and extract them to `~/bin/MobaXterm/slash/bin/`.
 
+# Set up PATHEXT Aliases
+
+In contrast to bash, Windows supports a configurable set of file extensions which can be executed when found on the PATH.
+These extensions are configured in the PATHEXT envioronment variable.
+
+  * Add ".LNK" to PATHEXT
+  * Use Explorer to add links to programs that shall be made available in ~/Bin
+
+Use genPathExtAliases to set up aliases for bash that will enable running the respective files via Pyhton.
+
+``` 
+cd ~dev
+git clone git@github.com:opcode81/genPathExtAliases.git
+cd genPathExtAliases
+pyton genPathExtAliases.py msys
+```
+
 # .bashrc
 
 ```
