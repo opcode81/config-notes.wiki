@@ -25,7 +25,7 @@ pyton genPathExtAliases.py msys
 ```
 clear
 
-source ~/dev/python/genpathextaliases/pathextAliases.sh
+source ~/dev/genpathextaliases/pathextAliases.sh
 
 alias ll="ls -l"
 alias cd..="cd .."
@@ -35,6 +35,7 @@ alias dev="cd ~/Dev"
 alias web="cd ~/Dev/Web"
 alias gti=git
 
+# call 'conda init' and adjust the PATH depending on the conda.sh file that is listed in the outputs
 source /C/ProgramData/Miniconda3/etc/profile.d/conda.sh
 
 # make sure rsync uses Putty's plink (should be in PATH)
