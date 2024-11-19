@@ -9,7 +9,7 @@ In contrast to bash, Windows supports a configurable set of file extensions whic
 These extensions are configured in the PATHEXT envioronment variable.
 
   * Add ".LNK" to PATHEXT
-  * Use Explorer to add links to programs that shall be made available in ~/Bin
+  * Use Explorer to add links to programs that shall be made available in ~/Bin; configure such links to run in "."
 
 Use genPathExtAliases to set up aliases for bash that will enable running the respective files via Pyhton.
 
