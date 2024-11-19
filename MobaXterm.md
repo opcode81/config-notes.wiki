@@ -1,7 +1,7 @@
 
 # Add binaries (from old MobaXterm version)
 
-[Download binaries](http://www.power-xs.net/opcode/temp/listing/software/MobaXterm-slash-bin.7z) (from MobaXterm/slash/bin folder of an old version) and extract them to `~/bin/MobaXterm/slash/bin/`.
+[Download binaries](http://www.power-xs.net/opcode/files/software/MobaXterm-slash-bin.7z) (from MobaXterm/slash/bin folder of an old version) and extract them to `~/bin/MobaXterm/slash/bin/`.
 
 # Set up PATHEXT Aliases
 
