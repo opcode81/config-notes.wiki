@@ -72,12 +72,14 @@ Recursively setting right differently for files and directories:
 # Access Control Lists (ACLs)
 
 ## Viewing ACLs
-- Check ACLs: `getfacl <filename>`
-- Example: `getfacl document.txt`
+
+    getfacl <filename>
 
 ## Setting ACLs
-- Base command: `setfacl [options] <rule> <filename>`
-- Options:
+
+    setfacl [options] <rule> <filename>`
+
+Options:
   - `-m`: modify/add ACL entry
   - `-x`: remove ACL entry
   - `-b`: remove all ACL entries
@@ -90,6 +92,10 @@ Recursively setting right differently for files and directories:
 
 ## Common Examples
 ```bash
+# Set group rights, both immediately and default rights for the future
+sudo setfacl -R -m g:mygroup:rwX <dir>
+sudo setfacl -R -d -m g:mygroup:rwX <dir>
+
 # Grant read/write to user
 setfacl -m u:alice:rw file.txt
 
