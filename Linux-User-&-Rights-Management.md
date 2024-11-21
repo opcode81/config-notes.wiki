@@ -83,7 +83,7 @@ Options:
   - `-m`: modify/add ACL entry
   - `-x`: remove ACL entry
   - `-b`: remove all ACL entries
-  - `-d`: set default ACL (same as prefix "d:")
+  - `-d`: set default ACL (shown as prefix "d:" by getfacl)
   - `-R`: recursive (apply to subdirectories)
 
 ## ACL Rule Format
