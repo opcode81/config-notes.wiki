@@ -83,6 +83,7 @@ Options:
   - `-m`: modify/add ACL entry
   - `-x`: remove ACL entry
   - `-b`: remove all ACL entries
+  - `-d`: set default ACL (same as prefix "d:")
   - `-R`: recursive (apply to subdirectories)
 
 ## ACL Rule Format
@@ -119,6 +120,7 @@ setfacl -R -m g:developers:rx directory/
 - `r`: read (4)
 - `w`: write (2)
 - `x`: execute (1)
+- `X`: execute, but only for directories
 - `-`: no permission (0)
 
 ## Requirements
