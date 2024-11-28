@@ -41,8 +41,8 @@ source /C/ProgramData/Miniconda3/etc/profile.d/conda.sh
 # make sure rsync uses Putty's plink (should be in PATH)
 export RSYNC_RSH="plink.exe"
 
-# add old MobaXterm binaries to path
-export PATH=$PATH:~/bin/MobaXterm/slash/bin
+# add old MobaXterm binaries to path (use abs. path!)
+export PATH=$PATH:/C/Users/dominik/bin/MobaXterm/slash/bin
 ``` 
 
 # .bash_profile
