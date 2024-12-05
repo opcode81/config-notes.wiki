@@ -7,11 +7,19 @@
 
 See docs [here](https://pixi.sh/latest/reference/pixi_configuration/#detached-environments)
 
+# General Usage
+
+Pixi uses two files two files, `pixi.toml` and `pixi.lock`, to store dependency information.
+
+**Creating an env from an existing `pixi.toml`**
+
+    pixi install
+
 # Usage in IntelliJ/PyCharm
 
 For activation to work, projects must add the dependency pixi-pycharm
 
     pixi add pixi-pycharm
 
-In the IDE, then add a *conda* env, adding the shim it adds as the conda executable.
+In the IDE, then add a *conda* env, adding the shim it adds as the conda executable (e.g. `path/to/pixi-project/envs/default/libexec/conda.bat`).
 See docs [here](https://pixi.sh/latest/ide_integration/pycharm/)
