@@ -1,6 +1,6 @@
 # Installation
 
-Windows (also to update to a new version):
+Windows:
 
     winget install prefix-dev.pixi
 
