@@ -1,3 +1,13 @@
+# Installation
+
+Windows (also to update to a new version):
+
+    winget install prefix-dev.pixi
+
+Linux:
+
+    curl -fsSL https://pixi.sh/install.sh | bash
+
 # Configuration (with detached environments)
 
 * set `PIXI_HOME` to the location where you want to store stuff
