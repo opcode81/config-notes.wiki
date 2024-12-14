@@ -4,6 +4,8 @@ Windows:
 
     winget install prefix-dev.pixi
 
+This may not install the latest version, unfortunately. All releases are available [here](https://github.com/prefix-dev/pixi/releases/)
+
 Linux:
 
     curl -fsSL https://pixi.sh/install.sh | bash
