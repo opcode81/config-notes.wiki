@@ -2,6 +2,10 @@
 
 Enables/disables/starts/stops service. See [reference documentation](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html).
 
+## List enabled services
+
+    systemctl list-unit-files --state=enabled
+
 ## Enabling a service
 
 Makes the service start on system book
@@ -51,7 +55,7 @@ Then `enable` and `start` the service:
     systemctl enable coolgpus
     systemctl start coolgpus
 
-# Serivce Logs (journalctl)
+# Service Logs (journalctl)
 
 See [usage guide](https://www.loggly.com/ultimate-guide/using-journalctl/)
 
