@@ -34,6 +34,11 @@ alias dir="ll"
 alias dev="cd ~/Dev"
 alias web="cd ~/Dev/Web"
 alias gti=git
+alias odev="cd /o/dev"
+alias git-split="sh ~/dev/git-split/git-split.sh"
+
+# project aliases
+alias sensai="TITLEPREFIX='sensai ';dev;cd ai/sensai; conda activate sensai"
 
 # call 'conda init' and adjust the PATH depending on the conda.sh file that is listed in the outputs
 source /C/ProgramData/Miniconda3/etc/profile.d/conda.sh
@@ -43,6 +48,8 @@ export RSYNC_RSH="plink.exe"
 
 # add old MobaXterm binaries to path (use abs. path!)
 export PATH=$PATH:/C/Users/dominik/bin/MobaXterm/slash/bin
+
+TITLEPREFIX="" # Don't show the useless "MINGW64" prefix in MobXterm tab name; override programmatically to set title
 ``` 
 
 # .bash_profile
