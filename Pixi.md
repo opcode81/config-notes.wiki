@@ -27,6 +27,13 @@ Pixi uses two files two files, `pixi.toml` and `pixi.lock`, to store dependency 
 
     pixi install
 
+**Unlocking a dependency/updating a dependency**
+
+    pixi update <dep>
+
+This can be necessary when, for example, adding a new dependency that requires a newer version of an existing dependency.
+Simply add the new dep to pixi.toml and then use `update` to resolve any conflict.
+
 # Usage in IntelliJ/PyCharm
 
 For activation to work, projects must add the dependency pixi-pycharm
