@@ -23,7 +23,7 @@ See docs [here](https://pixi.sh/latest/reference/pixi_configuration/#detached-en
 
 Pixi uses two files two files, `pixi.toml` and `pixi.lock`, to store dependency information.
 
-** Adding a dependency **
+**Adding a dependency**
 
     # conda
     pixi add mydep
