@@ -43,3 +43,18 @@ sudo service ssh start
 ```
 
 Would you like me to explain any of these steps in more detail?
+
+# Network Connectivity Issues
+
+... can be due to name server issues.
+
+    sudo vi /etc/resolv.conf
+
+and then comment out the old server and just use 
+
+    nameserver 8.8.8.8
+
+Shell script to do this:
+
+    sudo rm /etc/resolv.conf
+    echo "nameserver 8.8.8.8" | sudo tee /etc/resolv.conf
