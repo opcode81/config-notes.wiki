@@ -31,6 +31,12 @@ Pixi uses two files two files, `pixi.toml` and `pixi.lock`, to store dependency 
     # specific env
     pixi init <env-name>
 
+This creates pixi.toml.
+Initially, add the Python version and shim for PyCharm.
+
+    pixi add python=3.11
+    pixi add pixi-pycharm
+
 **Adding a dependency**
 
     # conda
