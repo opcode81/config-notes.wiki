@@ -23,6 +23,14 @@ See docs [here](https://pixi.sh/latest/reference/pixi_configuration/#detached-en
 
 Pixi uses two files two files, `pixi.toml` and `pixi.lock`, to store dependency information.
 
+**Initializing a project**
+
+    # default env for the project
+    pixi init
+
+    # specific env
+    pixi init <env-name>
+
 **Adding a dependency**
 
     # conda
