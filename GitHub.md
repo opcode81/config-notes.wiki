@@ -1,1 +1,2 @@
 * [Referencing code in a comment to show a line or range of lines](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet)
+* [Showing a warning/info box in a README](https://github.com/orgs/community/discussions/16925) 
