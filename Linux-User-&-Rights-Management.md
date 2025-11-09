@@ -12,7 +12,7 @@ Adding a user without a password (e.g. for technical users):
 
 ## Listing Members of a Group
 
-   getent group <groupname>
+    getent group <groupname>
 
 ## Renaming a Group
 
