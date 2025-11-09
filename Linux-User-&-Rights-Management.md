@@ -10,6 +10,10 @@ Adding a user without a password (e.g. for technical users):
 - Command: `groupadd <groupname>`
 - Example: `groupadd developers`
 
+## Listing Members of a Group
+
+   getent group <groupname>
+
 ## Renaming a Group
 
     groupmod -n new_name old_name
