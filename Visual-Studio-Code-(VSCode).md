@@ -4,6 +4,8 @@
 
 # Settings
 
+* Enable Settings Sync: Gear Icon (bottom left) / Sign in to sync settings
+
 * Project tree view indentation: Set `workbench.tree.indent` to a higher value (e.g. 20)
 
 # Create a Workspace
@@ -42,7 +44,7 @@ When using the **Jupyter** extension, setting the PYTHONPATH seems to be impossi
     export PYTHONPATH=/C/Users/Domini~1/dev/ai/sensai/src
     code sensAI.code-workspace 
 
-# Remote Developments
+# Remote Development
 
 1. Install the extension `Remote Development`
 2. Open a remote Project: Command palette (Ctrl+Shift+P): `Remote-SSH: Connect to Host...`
