@@ -11,10 +11,10 @@ Then use via `[foo](mylink)`.
 
 Example:
 
-```{admonition} Title
-:class: note
-Content here.
-```
+    ```{admonition} Title
+    :class: note
+    Content here.
+    ```
 
 Example without title:
 
