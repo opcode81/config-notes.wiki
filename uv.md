@@ -80,3 +80,13 @@ pytest
 - When dependencies change: `uv sync`
 - Day-to-day (tests, scripts, tooling): `uv run --no-sync …` (or activate venv and run normally)
 - Keep `UV_LINK_MODE=copy` if your env and uv cache are on different drives
+
+
+## Why uv is terrible
+
+* `uvx` cannot install a consistent environment for the application, because
+  * it ignores the Python version requirement in pyproject.toml; you essentially get a random version, which could be entirely incompatible (and not even allow depenendency resolution); see [unresolved issue from 2024](https://github.com/astral-sh/uv/issues/8206#issuecomment-4113536371)
+  * it ignores the `uv.lock` file, rendering the lock file mostly pointless. If you want well-defined dependencies, you have to pin everything directly in pyproject.toml and forget the lock mechanism even exists; see [unresolved issue from 2024](https://github.com/astral-sh/uv/issues/5815)
+* `uv run --directory <path> <myapp> [myargs]` changes the working directory to <path>, making it impossible to run a CLI tool that is intended to run from wherever it was called (normal CI usage)
+* `uvx` cannot run an application that uses resources outside the source folder. Therefore, one is forced to artificially move all resources (e.g. images) to a source folder. The tool dictates directory structure in ways that aren't reasonable.
+* [minor] One cannot install a tool and have it reference a dynamic location (such as a git branch), making the tool auto-update. This leaves no truly convenient ways for users to run an application from such a dynamic location directly via uv. `uvx --from git+http://... <myapp>` is quite cumbersome for something you do a lot.
