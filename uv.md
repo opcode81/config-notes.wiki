@@ -91,6 +91,6 @@ pytest
 * `uvx` cannot run an application that uses resources outside the source folder. Therefore, one is forced to artificially move all resources (e.g. images) to a source folder. The tool dictates directory structure in ways that aren't reasonable.
 * It centrally installs Python base installations to root locations (e.g. `C:\PythonXXX` on Windows) by default. Very invasive.
 * Its default behaviour is to recreate the environment for *every* execution (see above). This is not only unusual (as other tools take the opposite approach of separating env creation/update from executions *using* the env), it also creates some rather severe problems:
-  * This causes recreations and the respective launches to fail whenever an application using the environment is already running, because files are locked and therefore cannot be recreated.
+  * It causes recreations and the respective executions to fail whenever an application using the environment is already running, because files are locked and therefore cannot be recreated.
   * If it fails to apply its linking approach for environment creation (e.g. different drives on Windows), it keeps copying very large files *every single time*, over and over again. This actively destroys SSDs.
 * [minor] One cannot install a tool and have it reference a dynamic location (such as a git branch), making the tool auto-update. This leaves no truly convenient ways for users to run an application from such a dynamic location directly via uv. `uvx --from git+http://... <myapp>` is quite cumbersome for something you do a lot.
