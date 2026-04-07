@@ -4,6 +4,10 @@
 * ScreenToGif (for short clips of parts of the screen, save as gif or regular video)
 * Radeon Relive (for full-screen recordings only)
 
+# Utilities
+
+* Shotcut (for simple cuts/trims and excellent for speedup)
+
 # Video Arrangement
 
 ## PowerPoint
