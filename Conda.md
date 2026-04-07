@@ -1,6 +1,6 @@
 ## Special-Purpose Stuff
 
-### Removing a package with looking at dependencies
+### Removing a package without looking at dependencies
 
     conda remove --force <package>
 
