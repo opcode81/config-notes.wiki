@@ -1,0 +1,9 @@
+# GitHub
+
+        "github": {
+            "command": "npx",
+            "args": ["-y", "@modelcontextprotocol/server-github"],
+            "env": {
+              "GITHUB_TOKEN": "token-here"
+            }
+        }
