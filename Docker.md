@@ -5,6 +5,18 @@
 
 ## Installing Docker in WSL
 
+### With Docker Desktop
+
+Just install Docker Desktop and then enable the WSL distro (must be WSL 2) in the Docker desktop interface.
+
+1. Shut down all WSL instances:
+
+    wsl --shutdown
+
+2. Open Docker Desktop and go to Settings / Resources / WSL Integration. Enable the distro and apply.
+
+### Without Using Docker Desktop
+
     snap install docker
     apt-get install docker.io
 
