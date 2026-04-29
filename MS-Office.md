@@ -1,3 +1,7 @@
+# OneNote
+
+Great Plugin: [OneMark](https://onemark.neux.studio) for markdown support
+
 # Outlook
 
 ## Make view selection appear at bottom again (instead of sidebar)
