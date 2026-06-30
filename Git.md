@@ -1,3 +1,6 @@
+Local gitignore file (not versioned):
+
+    .git/info/exclude
 
 Checking out another branch's files without switching HEAD
 
