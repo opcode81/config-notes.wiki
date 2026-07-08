@@ -9,3 +9,11 @@ Checking out another branch's files without switching HEAD
 Compact log (just commit id and subject):
 
     git log --pretty=format:"%H %s"
+
+## WSL Setup
+
+Difftool setup with VSCode:
+```
+git config --global diff.tool vscode
+git config --global difftool.vscode.cmd 'code --wait --diff "$LOCAL" "$REMOTE"'
+```
