@@ -17,3 +17,5 @@ Difftool setup with VSCode:
 git config --global diff.tool vscode
 git config --global difftool.vscode.cmd 'code --wait --diff "$LOCAL" "$REMOTE"'
 ```
+
+VSCode is auto-installed the first time you enter `code` into the shell.
