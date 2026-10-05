@@ -85,7 +85,7 @@ pytest
 ## Why uv is terrible
 
 * `uvx` cannot install a consistent environment for the application, because
-  * it ignores the Python version requirement in pyproject.toml; you essentially get a random version, which could be entirely incompatible (and not even allow depenendency resolution); see [unresolved issue from 2024](https://github.com/astral-sh/uv/issues/8206#issuecomment-4113536371)
+  * it ignores the Python version requirement in pyproject.toml; you essentially get a random version, which could be entirely incompatible (and not even allow depenendency resolution); see [unresolved issue from 2024](https://github.com/astral-sh/uv/issues/8206#issuecomment-4113536371) and [issue from 2025](https://github.com/astral-sh/uv/issues/14110)
   * it ignores the `uv.lock` file, rendering the lock file mostly pointless. If you want well-defined dependencies, you have to pin everything directly in pyproject.toml and forget the lock mechanism even exists; see [unresolved issue from 2024](https://github.com/astral-sh/uv/issues/5815)
 * `uv run --directory <path> <myapp> [myargs]` changes the working directory to `<path>`, making it impossible to run a CLI tool that is intended to run from wherever it was called (normal CI usage)
 * `uvx` cannot run an application that uses resources outside the source folder. Therefore, one is forced to artificially move all resources (e.g. images) to a source folder. The tool dictates directory structure in ways that aren't reasonable.
